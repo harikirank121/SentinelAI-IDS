@@ -1,0 +1,16 @@
+version: '3.8'
+
+services:
+  sentinel_ids:
+    build: .
+    container_name: sentinel_ai_ids
+    ports:
+      - "5000:5000"
+    volumes:
+      - .:/app
+    network_mode: "host" # Needed for Scapy to capture host traffic
+    privileged: true # Needed for raw socket access
+    environment:
+      - SECRET_KEY=prod-secret-key-sentinel-2024
+      - FLASK_ENV=production
+    restart: unless-stopped

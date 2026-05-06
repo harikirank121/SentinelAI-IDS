@@ -1,0 +1,15 @@
+flask
+flask-sqlalchemy
+flask-login
+flask-bcrypt
+flask-socketio
+eventlet
+scapy
+pandas
+scikit-learn
+joblib
+requests
+python-dotenv
+flask-cors
+psutil
+numpy
